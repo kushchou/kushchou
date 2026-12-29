@@ -2,9 +2,7 @@
 
 **Health AI developer · clinical intelligence · local inference · med tech**
 
-Med student at Rabindranath Tagore (RNT) Medical College, Udaipur. 
-BS. Management + Technology @ School of Management & Entrepreneurship, Indian Institute of Technology, Jodhpur 
-Building clinical tools and local AI apps that run directly on the device.
+Med student at Rabindranath Tagore (RNT) Medical College, Udaipur ⏐ BS. Management + Technology @ School of Management & Entrepreneurship, Indian Institute of Technology, Jodhpur ⏐ Building clinical tools and local AI apps that run directly on the device.
 
 [kushchou.dev](https://kushchou.dev) · [kushagra26407@gmail.com](mailto:kushagra26407@gmail.com)
 
