@@ -2,7 +2,7 @@
 
 **Health AI developer · clinical intelligence · local inference · med tech**
 
-MBBS student at RNT Medical College, Udaipur. Building clinical tools and local AI apps that run directly on the device.
+Medical student at RNT Medical College, Udaipur. Building clinical tools and local AI apps that run directly on the device.
 
 [kushchou.dev](https://kushchou.dev) · [kushagra26407@gmail.com](mailto:kushagra26407@gmail.com)
 
